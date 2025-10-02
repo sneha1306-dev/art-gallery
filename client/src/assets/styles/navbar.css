@@ -1,0 +1,16 @@
+.navbarOuterDiv {
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+}
+
+.menuItems {
+    padding: 1rem 20px;
+    color: aliceblue;
+}
+.logo {
+    padding: 0.5rem 20px;
+    font-size: 2rem;
+    color: aliceblue;
+}
